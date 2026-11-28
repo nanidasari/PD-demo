@@ -5,6 +5,13 @@ backend:
 media_folder: "public/uploads"
 public_folder: "/uploads"
 
+# Keep uploaded filenames and slugs ASCII-only so characters like em dashes
+# never produce filenames Netlify cannot deploy.
+slug:
+  encoding: "ascii"
+  clean_accents: true
+  sanitize_replacement: "-"
+
 site_url: /
 display_url: /
 # "EXPORT SITE" appears in the CMS admin and downloads a content snapshot ZIP.
