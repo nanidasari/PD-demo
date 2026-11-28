@@ -1,0 +1,8 @@
+---
+name: K.Nagaraju
+role: Co-founder, Hapessebha Construction company
+quote: |-
+  “Pixcel Studio turned our ideas into stunning, professional designs.
+  Their creativity, quality, and attention to detail truly impressed us.
+  Highly recommended for reliable and impactful design solutions!”
+---
